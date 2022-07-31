@@ -57,12 +57,10 @@ cd ~ # (“tilde”)
 ```
 
 ### Adding and removing directories
-- Make a directory
-```bash
-mkdir #  
-```
+- Make a directory `mkdir`
+
 Make a new directory in your home directory called NGScourse
-```
+```bash
 mkdir NGScourse
 ```
 Check if it is in your home directory
@@ -70,10 +68,7 @@ Check if it is in your home directory
 ls
 ```
 
-- remove directory
-```bash
-rmdir 
-```
+- remove directory `rmdir `
 
 Remove the directory NGScourse
 ```bash
@@ -86,51 +81,199 @@ ls
 
 ### Adding new files
 
-- change file timestamps
-```
-touch # (Update the access and modification times of each FILE to the current time)
-```
+- change file timestamps `touch `<br>
+(Update the access and modification times of each FILE to the current time)
 
 Create the file new_test.txt
-```
+```bash
 touch new_test.txt
 ```
 
 Check if it worked:
-```
+```bash
 ls
 ```
 
-- Vi, a programmer's text editor
-```
-vi
-```
-- Create the file new_test2.txt
+- Vi, a programmer's text editor - `vi`
+
+Create the file new_test2.txt
 ```
 vi new_test2.txt
 ```
 
 [[https://github.com/gsilvaarias/genomica-SIEES/blob/main/images/Picture1.png|vi1]]
 
-- Change to editor mode
+Change to editor mode
+Press `i` (insert) and add text
 
-> Press “i” (insert) and add text
 [[https://github.com/gsilvaarias/genomica-SIEES/blob/main/images/Picture2.png|vi2]]
 
-- Exit the editor mode
+Save changes and exit the editor mode
+Press `esc` key
+Type `:wq`
+> (w – white) or save<br>
+> (q – quit)
 
-Press “esc” key
-Type “:wq”
-	 (w – white) or save
-	(q – quit)
+[[https://github.com/gsilvaarias/genomica-SIEES/blob/main/images/Picture3.png|vi3]]
 
--Check if it worked:
+Check if it worked:
 ```bash
 ls
 ```
 
+### Naming folders and files
+**Reserved characters and words**
+
+It is not possible to create a file and directory entries with the same name in a single directory.
+
+[[https://github.com/gsilvaarias/genomica-SIEES/blob/main/images/Picture4.png|vi4]]
+Source: [Wikipedia](https://en.wikipedia.org/wiki/File_name)
+
+Avoid commands names (e.g. cat, ls ...)<br>
+Avoid space
 
 
+### Display and merge files
+
+- Concatenate files and print on the standard output  `cat`
+	
+Using cat to check file content. Check the content of your file new_test2.txt
+```bash
+cat new_test2.txt
+```
+
+- Using cat to merge(or concatenate) files and redirect the output to a new file
+Go to the `example1` folder and type:
+```bash
+cd example1
+cat seq1.fasta # (you will see a sequence file in fasta format)
+```
+Now create the file `all_sequences.fasta` that contains all data of all files in the folder:
+```bash
+cat *.fasta > all_sequences.fasta
+```
+`*` is a quantifier that matches all files with the specified characters.
+
+Check the new file 
+```bash
+cat all_sequences.fasta
+```
+
+- Try another command with cat
+**Match **only files ending with `1.fasta`
+```bash
+cat *1.fasta > few_sequences.fasta
+```
+
+**Appending **more data from different files to `few_sequences.fasta`
+```bash
+cat *2.seq >> few_sequences.fasta
+```
+
+> Use `>>` to append at the end of the file
+
+Check the content of your file `few_sequences.fasta`
+```bash
+cat few_sequences.fasta
+```
+
+### Displaying huge files
+Show contents of a file, page by page with `less`
+	
+Check the content of the file `all_sequences.fasta` you already created
+```bash
+less all_sequences.fasta
+```
+Controls in `less`		
+> **space **– next page
+> **b **– back page
+> type **/seq86** – search for text `seq86`
+> **q** - quit
+
+### Copying files
+- Copy with `cp`
+
+Copying files in the same directory:
+
+Return to the home directory
+```bash
+cd
+cp new_test2.txt new_test2_copy.txt
+```
+
+Copying files in different directories (keeping the original filename)
+```bash
+mkdir bk
+cp new_test2.txt  bk/
+```
+
+Copying all files in a directory
+```bash
+cp example1/*.fasta  bk/
+```
+Check if it worked:
+```bash
+ls bk/
+```
+
+### Moving files
+move (rename) files with `mv`. Like ‘cut and paste’ (much faster than cp)
+> But be careful!!! Command interruption can lead to data loss
+
+Rename the `sequences.fasta` file
+```bash
+mv example1/all_sequences.fasta  my_seq.fas
+```
+
+Make a directory called `old_data` and move all fasta files into it
+```bash
+mkdir old_data
+mv example1/*.fasta  old_data/
+```
+Check if it worked
+```bash
+ls example1/
+ls old_data/
+```
+### Extracting specific rows from a file
+Search for string in a file and show matching lines with `grep`
+
+Go to the example2 folder and check the file data_set.csv
+	cd ~/example2
+Let’s make a file that only contains information about Solanum pennellii 
+	grep "pennellii" data_set.csv 
+	grep "pennellii" data_set.csv > S_pennellii_data.csv
+How many S. pennellii records we have?
+	grep -c "pennellii" data_set.csv
+Exclude all S. pennellii records
+	grep -v "pennellii" data_set.csv > data_set_wo_Spenn.csv
+
+Extracting lines
+
+head – shows the first lines of a file
+	head -n 5 data_set.csv
+	return the first 5 lines 
+
+tail – show the last lines of a file
+	tail -n 10 data_set.csv
+
+cut – show columns of a file
+	cut –f1,3 data_set.csv
+	return columns 1 and 3 delimited by tabs (default)
+	cut -d " " -f 1,3 data_set.csv (delimited by space)
+
+### Shortcuts
+
+Up and Down arrows: moves back and forward through your previous command history.
+Right and Left arrows: to move along your command line
+TAB key: auto-complete files, directories and command names
+Ctrl + c – terminate the command
+Ctrl + l – clear the screen
+Ending your session: exit
+
+man program_name – display information about the program 
+					(not in the frontend)
+	man grep
 
 
 
