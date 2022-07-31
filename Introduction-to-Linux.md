@@ -57,9 +57,10 @@ cd ~ # (“tilde”)
 ```
 
 ## Adding and removing directories
-
-mkdir – make directory 
-
+- Make a directory
+```
+mkdir #  
+```
 Make a new directory in your home directory called NGScourse
 ```
 mkdir NGScourse
@@ -68,5 +69,20 @@ Check if it is in your home directory
 ```
 ls
 ```
+
+– remove directory
+```
+rmdir 
+```
+
+Remove the directory NGScourse
+```
+rmdir NGScourse
+```
+Check if it worked:
+```
+ls
+```
+
 
 
