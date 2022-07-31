@@ -9,7 +9,7 @@ pwd # "print working directory”
 ```
 
 ### What are here?
-```
+```bash
 ls # “list”
 #Tell you all directories and files in your current directory.
 
@@ -18,6 +18,55 @@ ls – l # output information in long-form
 ls –a # lists all files, including hidden files
 ```
 
+### How to move around?
+```bash
+cd # “change directory”
+# move to any directory
+	
+## cd path (absolute or relative)
+## ./ (or just .) means current directory
+## ../ means parent directory (upward in the hierarchy or ‘backwards’)
+## “/” before the path name will look for the file in the root directory
+	
+### CASE SENSITIVE!!!
+```
 
+- Go to the top-level directory (root):
+```bash	
+cd /
+```
+
+- List the content of the folder:
+```bash
+ls
+```
+All files, devices, directories, or applications are located under this directory.<br>
+> bin      data  home   localscratch  mnt   root  srv  usr<br>
+> boot     dev   lib    lost+found    opt   run   sys  var<br>
+> cluster  etc   lib64  media   proc  sbin  tmp
+
+
+- Go back to your HOME directory:
+
+Tip:<br>
+No matter where you are on the system, for referring to your home directory, just type?
+```
+cd
+cd $HOME
+cd ~ # (“tilde”)
+```
+
+## Adding and removing directories
+
+mkdir – make directory 
+
+Make a new directory in your home directory called NGScourse
+```
+mkdir NGScourse
+```
+Check if it is in your home directory
+```
+ls
+```
 
 
