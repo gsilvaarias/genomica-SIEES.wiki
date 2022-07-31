@@ -58,7 +58,7 @@ cd ~ # (“tilde”)
 
 ### Adding and removing directories
 - Make a directory
-```
+```bash
 mkdir #  
 ```
 Make a new directory in your home directory called NGScourse
@@ -66,21 +66,21 @@ Make a new directory in your home directory called NGScourse
 mkdir NGScourse
 ```
 Check if it is in your home directory
-```
+```bash
 ls
 ```
 
 - remove directory
-```
+```bash
 rmdir 
 ```
 
 Remove the directory NGScourse
-```
+```bash
 rmdir NGScourse
 ```
 Check if it worked:
-```
+```bash
 ls
 ```
 
@@ -105,16 +105,29 @@ ls
 ```
 vi
 ```
-
-Create the file new_test2.txt
+- Create the file new_test2.txt
 ```
 vi new_test2.txt
 ```
 
 [[https://github.com/gsilvaarias/genomica-SIEES/blob/main/images/Picture1.png|vi1]]
 
+- Change to editor mode
 
+> Press “i” (insert) and add text
+[[https://github.com/gsilvaarias/genomica-SIEES/blob/main/images/Picture2.png|vi2]]
 
+- Exit the editor mode
+
+Press “esc” key
+Type “:wq”
+	 (w – white) or save
+	(q – quit)
+
+-Check if it worked:
+```bash
+ls
+```
 
 
 
