@@ -56,7 +56,7 @@ cd $HOME
 cd ~ # (“tilde”)
 ```
 
-## Adding and removing directories
+### Adding and removing directories
 - Make a directory
 ```
 mkdir #  
@@ -84,7 +84,7 @@ Check if it worked:
 ls
 ```
 
-## Adding new files
+### Adding new files
 
 - change file timestamps
 ```
@@ -100,6 +100,23 @@ Check if it worked:
 ```
 ls
 ```
+
+- Vi, a programmer's text editor
+```
+vi
+```
+
+Create the file new_test2.txt
+```
+vi new_test2.txt
+```
+
+[[/genomica-SIEES/blob/main/images/Picture1.png]]
+
+
+
+
+
 
 
 
