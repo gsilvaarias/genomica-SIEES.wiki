@@ -70,7 +70,7 @@ Check if it is in your home directory
 ls
 ```
 
-– remove directory
+- remove directory
 ```
 rmdir 
 ```
