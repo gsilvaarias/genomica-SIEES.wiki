@@ -1,6 +1,6 @@
 
-##Exploring the shell
-###Where am I?
+## Exploring the shell
+### Where am I?
 current directory – working directory
 
 ```bash
@@ -8,7 +8,7 @@ pwd # "print working directory”
 #Returns the absolute path of the directory you are currently located in.
 ```
 
-###What are here?
+### What are here?
 ```
 ls # “list”
 #Tell you all directories and files in your current directory.
