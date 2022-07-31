@@ -238,42 +238,65 @@ ls old_data/
 ### Extracting specific rows from a file
 Search for string in a file and show matching lines with `grep`
 
-Go to the example2 folder and check the file data_set.csv
-	cd ~/example2
-Let’s make a file that only contains information about Solanum pennellii 
-	grep "pennellii" data_set.csv 
-	grep "pennellii" data_set.csv > S_pennellii_data.csv
-How many S. pennellii records we have?
-	grep -c "pennellii" data_set.csv
-Exclude all S. pennellii records
-	grep -v "pennellii" data_set.csv > data_set_wo_Spenn.csv
+Go to the `example2` folder and explore the file `data_set.csv`
+```bash
+cd ~/example2
+less data_set.csv
+```
 
-Extracting lines
+Let’s make a file that only contains information about the species _Solanum pennellii_
+```bash
+grep "pennellii" data_set.csv 
+grep "pennellii" data_set.csv > S_pennellii_data.csv
+```
 
-head – shows the first lines of a file
-	head -n 5 data_set.csv
-	return the first 5 lines 
+How many records for _Solanum pennellii_ do we have?
+```bash
+grep -c "pennellii" data_set.csv
+```
 
-tail – show the last lines of a file
-	tail -n 10 data_set.csv
+Let's make a new file exclude all _Solanum pennellii_ records
+```bash
+grep -v "pennellii" data_set.csv > data_set_wo_Spenn.csv
+```
 
-cut – show columns of a file
-	cut –f1,3 data_set.csv
-	return columns 1 and 3 delimited by tabs (default)
-	cut -d " " -f 1,3 data_set.csv (delimited by space)
+### Extracting lines
+
+`head` – shows the first lines of a file
+```bash
+head -n 5 data_set.csv # returns the first 5 lines 
+```
+
+`tail` – shows the last lines of a file
+```bash
+tail -n 10 data_set.csv
+```
+
+`cut` – show columns of a file
+```bash
+cut –f1,3 data_set.csv # returns columns 1 and 3 delimited by tabs (default)
+```
+```bash
+cut -d " " -f 1,3 data_set.csv #(delimited by space)
+```
 
 ### Shortcuts
 
-Up and Down arrows: moves back and forward through your previous command history.
-Right and Left arrows: to move along your command line
-TAB key: auto-complete files, directories and command names
-Ctrl + c – terminate the command
-Ctrl + l – clear the screen
-Ending your session: exit
+`Up` and `Down` arrow buttons: moves back and forward through your previous command history.
 
-man program_name – display information about the program 
-					(not in the frontend)
-	man grep
+`Right` and `Left` arrow buttons: to move along your command line
+
+`TAB` key: auto-complete files, directories and command names
+
+`Ctrl + c` – terminate (kill) a running process
+`Ctrl + l` – clear the screen
+Ending your session: type `exit`
+
+`man program_name` – display information about the program 
+For example
+```bash
+man grep
+```
 
 
 
