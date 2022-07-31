@@ -111,7 +111,9 @@ Create the file new_test2.txt
 vi new_test2.txt
 ```
 
-[[/genomica-SIEES/blob/main/images/Picture1.png]]
+[[https://github.com/gsilvaarias/genomica-SIEES/blob/main/images/Picture1.png|vi1]]
+
+
 
 
 
