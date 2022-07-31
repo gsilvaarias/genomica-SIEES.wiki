@@ -84,5 +84,22 @@ Check if it worked:
 ls
 ```
 
+## Adding new files
+
+- change file timestamps
+```
+touch # (Update the access and modification times of each FILE to the current time)
+```
+
+Create the file new_test.txt
+```
+touch new_test.txt
+```
+
+Check if it worked:
+```
+ls
+```
+
 
 
