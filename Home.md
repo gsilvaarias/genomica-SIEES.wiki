@@ -13,4 +13,4 @@ El contenido completo del curso se puede encontrar a través de las páginas de 
 | 1 | 01/08 - 11 am | [Introducción práctica a Linux y la línea de comandos](https://github.com/gsilvaarias/genomica-SIEES/wiki/01.-Introduction-to-Linux) | [Diapositivas]() |
 ||||||
 | 2 | 01/08 - 2 pm | [Bases de datos NGS, tipos de datos y formatos](https://github.com/gsilvaarias/genomica-SIEES/wiki/03.-Download-genomic-data-and-File-formats) | [Diapositivas]()<br>[Video]() |
-| 2 | 02/08 - 3:30 pm | [Control de calidad y limpieza de datos]() | [Diapositivas]() |
+| 2 | 02/08 - 3:30 pm | [Control de calidad y limpieza de datos](https://github.com/gsilvaarias/genomica-SIEES/wiki/04.-Control-de-calidad-y-limpieza-de-datos) | [Diapositivas]() |
