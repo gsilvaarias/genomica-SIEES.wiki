@@ -1,4 +1,4 @@
-### Bienvenidos a la wiki del taller **Herramientas genómicas para el estudio de la biodiversidad** realizado en el marco del [Simposio Internacional en Ecología, Evolución y Sostenibilidad del Caribe – SIEES CARIBE 2022](http://sieescaribe.co/).
+Bienvenidos a la wiki del taller **Herramientas genómicas para el estudio de la biodiversidad** realizado en el marco del [Simposio Internacional en Ecología, Evolución y Sostenibilidad del Caribe – SIEES CARIBE 2022](http://sieescaribe.co/).
 
 Este curso es dirigido por Dr. Gustavo Silva y cuenta con la colaboración del Dr. Edgardo Ortiz, investigadores post-doctorales en las áreas de genética de poblaciones y filogenómica de la Universidad Técnica de Múnich. 
 
