@@ -12,5 +12,5 @@ El contenido completo del curso se puede encontrar a través de las páginas de 
 | 1 | 01/08 - 10:30 am | [Conexión al cluster](https://github.com/gsilvaarias/genomica-SIEES/blob/main/PPTs/03.Cluster_connection.pdf) |  |
 | 1 | 01/08 - 11 am | [Introducción práctica a Linux y la línea de comandos](https://github.com/gsilvaarias/genomica-SIEES/wiki/01.-Introduction-to-Linux) | [Diapositivas](https://github.com/gsilvaarias/genomica-SIEES/blob/main/PPTs/04.Introduction_to_Linux.pdf) |
 ||||||
-| 2 | 01/08 - 2 pm | [Bases de datos NGS, tipos de datos y formatos](https://github.com/gsilvaarias/genomica-SIEES/wiki/03.-Download-genomic-data-and-File-formats) | [Diapositivas]() |
+| 2 | 01/08 - 2 pm | [Bases de datos NGS, tipos de datos y formatos](https://github.com/gsilvaarias/genomica-SIEES/wiki/03.-Download-genomic-data-and-File-formats) |  |
 | 2 | 02/08 - 3:30 pm | [Control de calidad y limpieza de datos](https://github.com/gsilvaarias/genomica-SIEES/wiki/04.-Control-de-calidad-y-limpieza-de-datos) | [Diapositivas]() |
